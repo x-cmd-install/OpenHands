@@ -14,12 +14,12 @@ x install OpenHands
 
 ## Code insight
 
-Total: **480,428** lines of code across **2603** files in the top 5 languages.
+Total: **480,469** lines of code across **2603** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Tsx | 230,215 | 13,671 | 25,990 | 1224 |
-| TypeScript | 164,075 | 21,157 | 20,929 | 1303 |
+| Tsx | 230,216 | 13,675 | 25,990 | 1224 |
+| TypeScript | 164,115 | 21,164 | 20,933 | 1303 |
 | Json | 69,460 | 0 | 4 | 14 |
 | JavaScript | 12,729 | 4,109 | 1,546 | 57 |
 | Css | 1,384 | 122 | 232 | 5 |
@@ -32,37 +32,37 @@ Total: **480,428** lines of code across **2603** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.46.0` (2026-11-25)
-- **Last commit**: 2026-11-28
+- **Latest**: `v1.47.0` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 94,523 · **Forks**: 12,682 · **Open issues**: 5,754 · **Contributors**: 624
+- **Stars**: 94,581 · **Forks**: 12,699 · **Open issues**: 5,757 · **Contributors**: 624
 
 ## Totals (cumulative)
 
-- **Releases**: 169 · **Merged PRs**: 8731 · **Open PRs**: 590 · **Closed issues**: 5085 · **Open issues**: 669 · **Commits**: 9271
+- **Releases**: 170 · **Merged PRs**: 8736 · **Open PRs**: 587 · **Closed issues**: 5086 · **Open issues**: 671 · **Commits**: 9276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 406 | 183 | 168 | 153 | 471 |
-| last60d | 2026-09-30 | 26 | 858 | 337 | 514 | 321 | 912 |
-| 90d | 2026-08-31 | 34 | 1109 | 465 | 662 | 427 | 1149 |
-| last180d | 2026-06-02 | 67 | 1645 | 590 | 1027 | 634 | 1970 |
-| 360d | 2025-12-04 | 76 | 2889 | 590 | 1572 | 666 | 3640 |
-| last720d | 2024-12-09 | 100 | 5916 | 590 | 3313 | 669 | 6484 |
+| 30d | 2026-10-31 | 14 | 399 | 190 | 159 | 154 | 346 |
+| last60d | 2026-10-01 | 27 | 862 | 335 | 513 | 323 | 821 |
+| 90d | 2026-09-01 | 35 | 1107 | 460 | 658 | 427 | 1129 |
+| last180d | 2026-06-03 | 68 | 1643 | 587 | 1022 | 630 | 1853 |
+| 360d | 2025-12-05 | 77 | 2883 | 587 | 1567 | 668 | 3611 |
+| last720d | 2024-12-10 | 100 | 5910 | 587 | 3310 | 671 | 6485 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [agent-canvas_1.46.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.46.0/agent-canvas_1.46.0_amd64.deb) | 150.4 MiB | `runtime/deb/amd64` |
-| [OpenHands-Agent-Canvas-1.46.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.46.0/OpenHands-Agent-Canvas-1.46.0-universal.dmg) | 333.9 MiB | `other` |
-| [OpenHands-Agent-Canvas-Setup-1.46.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.46.0/OpenHands-Agent-Canvas-Setup-1.46.0.exe) | 161.0 MiB | `other` |
-| [OpenHands.Agent.Canvas-1.46.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.46.0/OpenHands.Agent.Canvas-1.46.0.AppImage) | 191.4 MiB | `other` |
+| [agent-canvas_1.47.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.47.0/agent-canvas_1.47.0_amd64.deb) | 150.4 MiB | `runtime/deb/amd64` |
+| [OpenHands-Agent-Canvas-1.47.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.47.0/OpenHands-Agent-Canvas-1.47.0-universal.dmg) | 333.9 MiB | `other` |
+| [OpenHands-Agent-Canvas-Setup-1.47.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.47.0/OpenHands-Agent-Canvas-Setup-1.47.0.exe) | 161.0 MiB | `other` |
+| [OpenHands.Agent.Canvas-1.47.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.47.0/OpenHands.Agent.Canvas-1.47.0.AppImage) | 191.4 MiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:27:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:59:22Z._
