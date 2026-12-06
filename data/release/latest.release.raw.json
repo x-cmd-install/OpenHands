@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 157953400,
       "digest": "sha256:ea2a16bc069a54a52d77328919578859367d3b76ce9d52c2e3e74ca6f578409f",
-      "download_count": 8,
+      "download_count": 40,
       "created_at": "2026-12-05T02:19:36Z",
       "updated_at": "2026-12-05T02:19:43Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.49.0/agent-canvas_1.49.0_amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 350335099,
       "digest": "sha256:14083e906ecfbe4e30b07deffcc4264b1ff84c9555138214f6d5c2ab2675d0f6",
-      "download_count": 16,
+      "download_count": 72,
       "created_at": "2026-12-05T02:22:20Z",
       "updated_at": "2026-12-05T02:22:34Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.49.0/OpenHands-Agent-Canvas-1.49.0-universal.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 169170452,
       "digest": "sha256:783d13a09662acacc8632ffa62b6961a61887b18fcced58d9728c42c97e0bbd6",
-      "download_count": 35,
+      "download_count": 203,
       "created_at": "2026-12-05T02:21:27Z",
       "updated_at": "2026-12-05T02:21:32Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.49.0/OpenHands-Agent-Canvas-Setup-1.49.0.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 200910748,
       "digest": "sha256:c0f19368a5941896471cefbc86d8abe8627480075df9f40512aaca2092bafe1b",
-      "download_count": 14,
+      "download_count": 39,
       "created_at": "2026-12-05T02:19:36Z",
       "updated_at": "2026-12-05T02:19:47Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.49.0/OpenHands.Agent.Canvas-1.49.0.AppImage"
@@ -186,13 +186,13 @@
   "body": "## 1.49.0 (2026-12-03)\n\n<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n## What's Changed\n### Features\n* feat(automations): select multiple events with searchable provider labels by @ak684 in https://github.com/OpenHands/OpenHands/pull/19462\n### Bug Fixes\n* fix(settings): stop combobox chevron from covering clear button by @alaettin10 in https://github.com/OpenHands/OpenHands/pull/20133\n### Documentation\n* docs(verify-openhands): map maintenance 2026-12-02 by @enyst in https://github.com/OpenHands/OpenHands/pull/20226\n### Maintenance\n* refactor: name Home launcher viewport spacing by @smolpaws in https://github.com/OpenHands/OpenHands/pull/20092\n* refactor: name settings list viewport height by @smolpaws in https://github.com/OpenHands/OpenHands/pull/20093\n* refactor: name image lightbox viewport bounds by @smolpaws in https://github.com/OpenHands/OpenHands/pull/20234\n* refactor: name MCP logo image inset by @smolpaws in https://github.com/OpenHands/OpenHands/pull/20235\n### Other Changes\n* chore(deps-dev): bump @types/react from 19.3.2 to 19.3.3 in the react group by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20252\n* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20251\n* chore(deps-dev): bump the testing group with 3 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20253\n* chore(deps): bump lucide-react from 1.79.0 to 1.80.0 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20255\n* chore(deps-dev): bump electron from 45.4.1 to 45.5.0 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20257\n* chore(deps): bump posthog-js from 1.454.4 to 1.455.2 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20256\n* chore(deps-dev): bump @types/node from 26.6.7 to 26.6.11 in the types group across 1 directory by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20254\n\n## New Contributors\n* @alaettin10 made their first contribution in https://github.com/OpenHands/OpenHands/pull/20133\n\n**Full Changelog**: https://github.com/OpenHands/OpenHands/compare/v1.48.0...v1.49.0\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).\n<!-- AGENT_CANVAS_DOCKER_START -->\n\n<!-- macos-install-note -->\n### macOS install note\n\nThe app isn't signed with an Apple Developer ID yet, so macOS may call a\ndownloaded build *\"damaged\"* — it's Gatekeeper quarantine, not a bad file.\nAfter moving the app to Applications, clear the flag once, then open normally:\n\n```sh\nxattr -dr com.apple.quarantine \"/Applications/OpenHands Agent Canvas.app\"\n```\n\nSigning + notarization is tracked in OpenHands/OpenHands#16774.\n",
   "reactions": {
     "url": "https://api.github.com/repos/OpenHands/OpenHands/releases/469946905/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
+    "heart": 2,
     "rocket": 0,
     "eyes": 0
   },
