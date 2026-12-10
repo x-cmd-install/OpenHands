@@ -1,0 +1,177 @@
+about:
+  description: "🙌 OpenHands: AI-Driven Development"
+  license: MIT
+  homepage: https://openhands.dev
+  head: 925e29a
+  archived: false
+  latestVersion: "v1.51.0"
+  latestRelease: "v1.51.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-10T12:48:49Z
+timeline:
+  created: 2024-03-13
+  lastCommit: 2026-12-10
+  lastVersion: 2026-12-08
+  lastRelease: 2026-12-08
+  lastPrerelease: 
+popularity:
+  star: 95279
+  watcher: 502
+  fork: 12791
+  release: 174
+  contributor: 633
+  pullRequest: 13643
+  issue: 5862
+language:
+  TypeScript: 16703695
+  JavaScript: 1246990
+  Python: 63330
+  Shell: 50478
+  CSS: 50326
+  HTML: 43065
+  Dockerfile: 12204
+  Go Template: 3195
+totalBytes: 18173283
+recent:
+  last30d:
+    since: 2026-11-10
+    release: 14
+    mergedPR: 334
+    openPR: 237
+    closedIssue: 107
+    openIssue: 145
+    commit: 345
+  last60d:
+    since: 2026-10-11
+    release: 29
+    mergedPR: 861
+    openPR: 365
+    closedIssue: 458
+    openIssue: 310
+    commit: 848
+  last90d:
+    since: 2026-09-11
+    release: 38
+    mergedPR: 1201
+    openPR: 502
+    closedIssue: 695
+    openIssue: 422
+    commit: 1198
+  last180d:
+    since: 2026-06-13
+    release: 71
+    mergedPR: 1718
+    openPR: 658
+    closedIssue: 1064
+    openIssue: 649
+    commit: 1879
+  last360d:
+    since: 2025-12-15
+    release: 81
+    mergedPR: 2965
+    openPR: 658
+    closedIssue: 1610
+    openIssue: 696
+    commit: 3715
+  last720d:
+    since: 2024-12-20
+    release: 100
+    mergedPR: 5961
+    openPR: 658
+    closedIssue: 3322
+    openIssue: 699
+    commit: 6536
+total:
+  release: 174
+  mergedPR: 8882
+  openPR: 658
+  closedIssue: 5163
+  openIssue: 699
+  commit: 9420
+---
+path: /home/runner/.x-repo/github.com/OpenHands/OpenHands
+collectedAt: 2026-12-10T12:49:43Z
+loc:
+  Tsx:
+    code: 246517
+    comments: 14243
+    blanks: 27401
+    files: 1264
+  TypeScript:
+    code: 170032
+    comments: 21609
+    blanks: 21477
+    files: 1342
+  Json:
+    code: 71767
+    comments: 0
+    blanks: 4
+    files: 15
+  JavaScript:
+    code: 13124
+    comments: 4238
+    blanks: 1577
+    files: 61
+  Css:
+    code: 1448
+    comments: 122
+    blanks: 251
+    files: 5
+  Python:
+    code: 752
+    comments: 43
+    blanks: 114
+    files: 5
+  Sh:
+    code: 558
+    comments: 361
+    blanks: 64
+    files: 3
+  Svg:
+    code: 516
+    comments: 1
+    blanks: 0
+    files: 110
+  Yaml:
+    code: 472
+    comments: 177
+    blanks: 22
+    files: 8
+  Dockerfile:
+    code: 129
+    comments: 71
+    blanks: 28
+    files: 1
+  Pan:
+    code: 91
+    comments: 0
+    blanks: 11
+    files: 1
+  Html:
+    code: 44
+    comments: 0
+    blanks: 0
+    files: 1
+  Xml:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2021
+    blanks: 716
+    files: 23
+  Text:
+    code: 0
+    comments: 512
+    blanks: 24
+    files: 4
+total:
+  code: 506034
+  comments: 43478
+  blanks: 51755
+  files: 2844
+---
+
+---
