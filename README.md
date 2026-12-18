@@ -14,15 +14,15 @@ x install OpenHands
 
 ## Code insight
 
-Total: **529,860** lines of code across **2679** files in the top 5 languages.
+Total: **530,640** lines of code across **2680** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Tsx | 258,273 | 14,867 | 28,498 | 1250 |
-| TypeScript | 178,284 | 22,405 | 22,218 | 1342 |
+| Tsx | 258,558 | 14,873 | 28,516 | 1250 |
+| TypeScript | 178,725 | 22,423 | 22,247 | 1343 |
 | Json | 74,319 | 0 | 5 | 15 |
-| JavaScript | 14,886 | 4,747 | 1,690 | 67 |
-| Css | 1,525 | 135 | 264 | 5 |
+| JavaScript | 14,936 | 4,747 | 1,689 | 67 |
+| Css | 1,529 | 137 | 265 | 5 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **529,860** lines of code across **2679** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.54.0` (2026-12-12)
-- **Last commit**: 2026-12-17
+- **Latest**: `v1.55.0` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 95,719 · **Forks**: 12,861 · **Open issues**: 5,963 · **Contributors**: 635
+- **Stars**: 95,792 · **Forks**: 12,880 · **Open issues**: 5,977 · **Contributors**: 635
 
 ## Totals (cumulative)
 
-- **Releases**: 177 · **Merged PRs**: 8993 · **Open PRs**: 702 · **Closed issues**: 5226 · **Open issues**: 737 · **Commits**: 9531
+- **Releases**: 178 · **Merged PRs**: 9011 · **Open PRs**: 710 · **Closed issues**: 5236 · **Open issues**: 741 · **Commits**: 9548
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 13 | 351 | 257 | 137 | 175 | 371 |
-| last60d | 2026-10-18 | 30 | 851 | 384 | 423 | 318 | 858 |
-| 90d | 2026-09-18 | 38 | 1196 | 520 | 716 | 436 | 1253 |
-| last180d | 2026-06-20 | 74 | 1784 | 702 | 1106 | 682 | 1922 |
-| 360d | 2025-12-22 | 83 | 3038 | 702 | 1651 | 734 | 3790 |
-| last720d | 2024-12-27 | 100 | 6004 | 702 | 3332 | 737 | 6581 |
+| 30d | 2026-11-18 | 14 | 355 | 254 | 144 | 168 | 387 |
+| last60d | 2026-10-19 | 31 | 845 | 389 | 408 | 317 | 874 |
+| 90d | 2026-09-19 | 39 | 1211 | 522 | 724 | 439 | 1269 |
+| last180d | 2026-06-21 | 75 | 1801 | 710 | 1116 | 686 | 1938 |
+| 360d | 2025-12-23 | 84 | 3048 | 710 | 1656 | 738 | 3806 |
+| last720d | 2024-12-28 | 100 | 6017 | 710 | 3336 | 741 | 6589 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [agent-canvas_1.54.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.54.0/agent-canvas_1.54.0_amd64.deb) | 151.2 MiB | `runtime/deb/amd64` |
-| [OpenHands-Agent-Canvas-1.54.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.54.0/OpenHands-Agent-Canvas-1.54.0-universal.dmg) | 335.1 MiB | `other` |
-| [OpenHands-Agent-Canvas-Setup-1.54.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.54.0/OpenHands-Agent-Canvas-Setup-1.54.0.exe) | 161.8 MiB | `other` |
-| [OpenHands.Agent.Canvas-1.54.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.54.0/OpenHands.Agent.Canvas-1.54.0.AppImage) | 192.5 MiB | `other` |
+| [agent-canvas_1.55.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.55.0/agent-canvas_1.55.0_amd64.deb) | 151.3 MiB | `runtime/deb/amd64` |
+| [OpenHands-Agent-Canvas-1.55.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.55.0/OpenHands-Agent-Canvas-1.55.0-universal.dmg) | 334.9 MiB | `other` |
+| [OpenHands-Agent-Canvas-Setup-1.55.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.55.0/OpenHands-Agent-Canvas-Setup-1.55.0.exe) | 161.5 MiB | `other` |
+| [OpenHands.Agent.Canvas-1.55.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.55.0/OpenHands.Agent.Canvas-1.55.0.AppImage) | 192.0 MiB | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:33:23Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:49:53Z._
