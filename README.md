@@ -14,13 +14,13 @@ x install OpenHands
 
 ## Code insight
 
-Total: **541,142** lines of code across **2710** files in the top 5 languages.
+Total: **542,848** lines of code across **2722** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Tsx | 263,283 | 15,113 | 28,880 | 1264 |
-| TypeScript | 183,058 | 22,776 | 22,574 | 1359 |
-| Json | 75,674 | 0 | 4 | 15 |
+| Tsx | 264,372 | 15,250 | 28,983 | 1270 |
+| TypeScript | 183,405 | 22,893 | 22,624 | 1365 |
+| Json | 75,944 | 0 | 4 | 15 |
 | JavaScript | 14,968 | 4,752 | 1,689 | 67 |
 | Css | 1,586 | 147 | 271 | 5 |
 
@@ -33,27 +33,27 @@ Total: **541,142** lines of code across **2710** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.57.0` (2026-12-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 95,908 · **Forks**: 12,906 · **Open issues**: 6,008 · **Contributors**: 635
+- **Stars**: 95,969 · **Forks**: 12,914 · **Open issues**: 6,009 · **Contributors**: 635
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 9052 · **Open PRs**: 713 · **Closed issues**: 5263 · **Open issues**: 745 · **Commits**: 9587
+- **Releases**: 180 · **Merged PRs**: 9058 · **Open PRs**: 704 · **Closed issues**: 5264 · **Open issues**: 745 · **Commits**: 9593
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 15 | 364 | 252 | 164 | 169 | 426 |
-| last60d | 2026-10-21 | 30 | 847 | 385 | 414 | 305 | 913 |
-| 90d | 2026-09-21 | 41 | 1242 | 517 | 740 | 440 | 1308 |
-| last180d | 2026-06-23 | 77 | 1831 | 713 | 1138 | 687 | 1977 |
-| 360d | 2025-12-25 | 86 | 3084 | 713 | 1683 | 742 | 3845 |
-| last720d | 2024-12-30 | 100 | 6045 | 713 | 3351 | 745 | 6619 |
+| 30d | 2026-11-21 | 14 | 357 | 239 | 161 | 161 | 333 |
+| last60d | 2026-10-22 | 30 | 825 | 373 | 401 | 298 | 814 |
+| 90d | 2026-09-22 | 41 | 1236 | 505 | 732 | 434 | 1247 |
+| last180d | 2026-06-24 | 77 | 1830 | 704 | 1139 | 687 | 1910 |
+| 360d | 2025-12-26 | 86 | 3083 | 704 | 1679 | 742 | 3800 |
+| last720d | 2024-12-31 | 100 | 6039 | 704 | 3346 | 745 | 6610 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:31:14Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T03:51:07Z._
