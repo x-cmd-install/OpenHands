@@ -14,13 +14,13 @@ x install OpenHands
 
 ## 代码洞察
 
-合计: **542,848** 行代码（覆盖前 5 种语言、共 **2722** 个文件）。
+合计: **545,753** 行代码（覆盖前 5 种语言、共 **2731** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Tsx | 264,372 | 15,250 | 28,983 | 1270 |
-| TypeScript | 183,405 | 22,893 | 22,624 | 1365 |
-| Json | 75,944 | 0 | 4 | 15 |
+| Tsx | 266,218 | 15,420 | 29,172 | 1278 |
+| TypeScript | 184,319 | 22,953 | 22,692 | 1366 |
+| Json | 76,089 | 0 | 4 | 15 |
 | JavaScript | 14,968 | 4,752 | 1,689 | 67 |
 | Css | 1,586 | 147 | 271 | 5 |
 
@@ -32,37 +32,37 @@ x install OpenHands
 
 ## 发布
 
-- **最新版本**: `v1.57.0` (2026-12-18)
+- **最新版本**: `v1.58.0` (2026-12-21)
 - **最近提交**: 2026-12-21
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 95,969 · **Fork**: 12,914 · **开放 issue**: 6,009 · **贡献者**: 635
+- **Star**: 96,068 · **Fork**: 12,932 · **开放 issue**: 6,027 · **贡献者**: 635
 
 ## 累计统计
 
-- **发布数**: 180 · **已合并 PR**: 9058 · **开放 PR**: 704 · **已关闭 issue**: 5264 · **开放 issue**: 745 · **提交数**: 9593
+- **发布数**: 181 · **已合并 PR**: 9069 · **开放 PR**: 706 · **已关闭 issue**: 5269 · **开放 issue**: 758 · **提交数**: 9604
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 14 | 357 | 239 | 161 | 161 | 333 |
-| last60d | 2026-10-22 | 30 | 825 | 373 | 401 | 298 | 814 |
-| 90d | 2026-09-22 | 41 | 1236 | 505 | 732 | 434 | 1247 |
-| last180d | 2026-06-24 | 77 | 1830 | 704 | 1139 | 687 | 1910 |
-| 360d | 2025-12-26 | 86 | 3083 | 704 | 1679 | 742 | 3800 |
-| last720d | 2024-12-31 | 100 | 6039 | 704 | 3346 | 745 | 6610 |
+| 30d | 2026-11-22 | 15 | 360 | 232 | 161 | 165 | 344 |
+| last60d | 2026-10-23 | 28 | 820 | 372 | 395 | 305 | 825 |
+| 90d | 2026-09-23 | 40 | 1240 | 500 | 730 | 447 | 1258 |
+| last180d | 2026-06-25 | 77 | 1827 | 706 | 1142 | 700 | 1921 |
+| 360d | 2025-12-27 | 87 | 3089 | 706 | 1682 | 755 | 3811 |
+| last720d | 2025-01-01 | 100 | 6045 | 706 | 3346 | 758 | 6609 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [agent-canvas_1.57.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.57.0/agent-canvas_1.57.0_amd64.deb) | 150.7 MiB | `runtime/deb/amd64` |
-| [OpenHands-Agent-Canvas-1.57.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.57.0/OpenHands-Agent-Canvas-1.57.0-universal.dmg) | 334.9 MiB | `other` |
-| [OpenHands-Agent-Canvas-Setup-1.57.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.57.0/OpenHands-Agent-Canvas-Setup-1.57.0.exe) | 161.6 MiB | `other` |
-| [OpenHands.Agent.Canvas-1.57.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.57.0/OpenHands.Agent.Canvas-1.57.0.AppImage) | 192.1 MiB | `other` |
+| [agent-canvas_1.58.0_amd64.deb](https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/agent-canvas_1.58.0_amd64.deb) | 151.4 MiB | `runtime/deb/amd64` |
+| [OpenHands-Agent-Canvas-1.58.0-universal.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands-Agent-Canvas-1.58.0-universal.dmg) | 334.9 MiB | `other` |
+| [OpenHands-Agent-Canvas-Setup-1.58.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands-Agent-Canvas-Setup-1.58.0.exe) | 161.6 MiB | `other` |
+| [OpenHands.Agent.Canvas-1.58.0.AppImage](https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands.Agent.Canvas-1.58.0.AppImage) | 192.1 MiB | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ OpenHands 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T03:51:08Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T05:25:18Z._
