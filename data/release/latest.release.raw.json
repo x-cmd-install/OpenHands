@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 158773240,
       "digest": "sha256:304a3c263ae6520fe5687932fba607c861862c673a70df04dff9b82b83f54566",
-      "download_count": 9,
+      "download_count": 54,
       "created_at": "2026-12-21T23:22:38Z",
       "updated_at": "2026-12-21T23:22:44Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/agent-canvas_1.58.0_amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 351158172,
       "digest": "sha256:1ddf26741a544a78b7ee8aacd166150868645fa7c85fb8874df7702c2cdeaacf",
-      "download_count": 14,
+      "download_count": 86,
       "created_at": "2026-12-21T23:28:12Z",
       "updated_at": "2026-12-21T23:28:26Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands-Agent-Canvas-1.58.0-universal.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 169439143,
       "digest": "sha256:c616daa0ac8cbabc2d9cd085564e1351d7fe62c9acd7f59a628ea3ec5be492cc",
-      "download_count": 57,
+      "download_count": 339,
       "created_at": "2026-12-21T23:22:34Z",
       "updated_at": "2026-12-21T23:22:39Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands-Agent-Canvas-Setup-1.58.0.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 201426239,
       "digest": "sha256:fd5334d849e401b8b53b0b0538ab73a19f5586831403dda16f4144f1e09afc5b",
-      "download_count": 8,
+      "download_count": 47,
       "created_at": "2026-12-21T23:22:38Z",
       "updated_at": "2026-12-21T23:22:45Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.58.0/OpenHands.Agent.Canvas-1.58.0.AppImage"
@@ -184,5 +184,17 @@
   "tarball_url": "https://api.github.com/repos/OpenHands/OpenHands/tarball/v1.58.0",
   "zipball_url": "https://api.github.com/repos/OpenHands/OpenHands/zipball/v1.58.0",
   "body": "## 1.58.0 (2026-12-21)\n\n<!-- Release notes generated using configuration in .github/release.yml at main -->\n\n## What's Changed\n### Features\n* feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20196\n* feat: render factory table metric cards by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/20920\n* feat(factories): draw time series metric card reads by @reedhopkins-openhands in https://github.com/OpenHands/OpenHands/pull/20911\n### Bug Fixes\n* fix(chat): keep a home model pick from changing the org's default LLM profile (OHE-3455) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20907\n* fix(chat): keep message hover actions inside the chat column below md by @enyst in https://github.com/OpenHands/OpenHands/pull/20927\n* fix(settings): manage provider connections from the Agent page by @SaltGardenia in https://github.com/OpenHands/OpenHands/pull/20610\n* fix(factories): size, options and row fit for table cards by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20935\n* fix(factories): show every installed metric card by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20934\n* fix(factories): style the runs-per-day card like the other cards by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20946\n* fix(factories): keep a card's title and footer when the Overview layout is saved by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20958\n### Maintenance\n* chore(deps-dev): bump @types/node from 26.6.11 to 26.6.12 in the types group by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20916\n* chore(deps): bump the i18next group with 2 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20913\n* chore(deps): bump posthog-js from 1.458.3 to 1.458.9 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20917\n* chore(deps): bump the react-router group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20918\n* chore(deps-dev): bump jsdom from 31.1.0 to 31.2.0 in the testing group by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20914\n* chore(deps-dev): bump the eslint group with 2 updates by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20915\n* chore(deps): bump @microlink/react-json-view from 1.31.56 to 1.31.58 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20939\n* chore(deps): bump ws from 8.23.1 to 8.23.2 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20940\n* chore(deps): bump lucide-react from 1.88.0 to 1.91.0 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20938\n* chore(deps-dev): bump eslint-plugin-import-x from 4.20.0 to 4.20.1 in the eslint group by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20936\n* chore(deps): bump downshift from 9.5.3 to 9.6.0 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20937\n* chore(deps): bump posthog-js from 1.458.9 to 1.458.10 by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20953\n* chore(deps-dev): bump jsdom from 31.2.0 to 31.3.0 in the testing group by @dependabot[bot] in https://github.com/OpenHands/OpenHands/pull/20952\n* chore: bump agent-server to 1.73.1, automation to 2.2.0, extensions to 0.46.0 by @openhands-release-bot[bot] in https://github.com/OpenHands/OpenHands/pull/20971\n\n## New Contributors\n* @reedhopkins-openhands made their first contribution in https://github.com/OpenHands/OpenHands/pull/20911\n\n**Full Changelog**: https://github.com/OpenHands/OpenHands/compare/v1.57.0...v1.58.0\n\n---\nThis PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).\n<!-- AGENT_CANVAS_DOCKER_START -->\n\n<!-- macos-install-note -->\n### macOS install note\n\nThe app isn't signed with an Apple Developer ID yet, so macOS may call a\ndownloaded build *\"damaged\"* — it's Gatekeeper quarantine, not a bad file.\nAfter moving the app to Applications, clear the flag once, then open normally:\n\n```sh\nxattr -dr com.apple.quarantine \"/Applications/OpenHands Agent Canvas.app\"\n```\n\nSigning + notarization is tracked in OpenHands/OpenHands#16774.\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/OpenHands/OpenHands/releases/491997962/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 8
 }
