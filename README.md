@@ -33,27 +33,27 @@ Total: **545,753** lines of code across **2731** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.58.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 96,068 · **Forks**: 12,932 · **Open issues**: 6,027 · **Contributors**: 635
+- **Stars**: 96,151 · **Forks**: 12,942 · **Open issues**: 6,041 · **Contributors**: 635
 
 ## Totals (cumulative)
 
-- **Releases**: 181 · **Merged PRs**: 9069 · **Open PRs**: 706 · **Closed issues**: 5269 · **Open issues**: 758 · **Commits**: 9604
+- **Releases**: 181 · **Merged PRs**: 9075 · **Open PRs**: 719 · **Closed issues**: 5271 · **Open issues**: 770 · **Commits**: 9610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 15 | 360 | 232 | 161 | 165 | 344 |
-| last60d | 2026-10-23 | 28 | 820 | 372 | 395 | 305 | 825 |
-| 90d | 2026-09-23 | 40 | 1240 | 500 | 730 | 447 | 1258 |
-| last180d | 2026-06-25 | 77 | 1827 | 706 | 1142 | 700 | 1921 |
-| 360d | 2025-12-27 | 87 | 3089 | 706 | 1682 | 755 | 3811 |
-| last720d | 2025-01-01 | 100 | 6045 | 706 | 3346 | 758 | 6609 |
+| 30d | 2026-11-23 | 15 | 344 | 242 | 151 | 177 | 350 |
+| last60d | 2026-10-24 | 26 | 815 | 381 | 386 | 313 | 831 |
+| 90d | 2026-09-24 | 39 | 1234 | 511 | 723 | 457 | 1264 |
+| last180d | 2026-06-26 | 77 | 1827 | 719 | 1141 | 710 | 1927 |
+| 360d | 2025-12-28 | 87 | 3093 | 719 | 1684 | 767 | 3817 |
+| last720d | 2025-01-02 | 100 | 6036 | 719 | 3338 | 770 | 6612 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:25:17Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:40:31Z._
