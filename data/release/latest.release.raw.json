@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 158804688,
       "digest": "sha256:9d84ae74fa69296ca8fe8a103e60a8c363d708b93750f1d81733dc9bf36c3998",
-      "download_count": 77,
+      "download_count": 109,
       "created_at": "2026-12-24T11:58:37Z",
       "updated_at": "2026-12-24T11:58:57Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/agent-canvas_1.60.0_amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 351163322,
       "digest": "sha256:a7c83ca42f7cc97165fc8f6adefd391917086ae136b3eae57fc818e8158dc9bf",
-      "download_count": 43,
+      "download_count": 116,
       "created_at": "2026-12-24T12:04:20Z",
       "updated_at": "2026-12-24T12:04:42Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-1.60.0-universal.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 169447207,
       "digest": "sha256:43dc091a69f20721486e87849f512c3a1278058fa544617431adacc130827583",
-      "download_count": 227,
+      "download_count": 512,
       "created_at": "2026-12-24T11:59:59Z",
       "updated_at": "2026-12-24T12:00:05Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands-Agent-Canvas-Setup-1.60.0.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 201434491,
       "digest": "sha256:975124aa7673d85ec204c40e6af7c0a0a2abb14e1b28221126925294d5091d65",
-      "download_count": 63,
+      "download_count": 108,
       "created_at": "2026-12-24T11:58:37Z",
       "updated_at": "2026-12-24T11:58:46Z",
       "browser_download_url": "https://github.com/OpenHands/OpenHands/releases/download/v1.60.0/OpenHands.Agent.Canvas-1.60.0.AppImage"
