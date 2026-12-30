@@ -38,22 +38,22 @@ Total: **552,439** lines of code across **2742** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 96,628 · **Forks**: 13,028 · **Open issues**: 6,090 · **Contributors**: 636
+- **Stars**: 96,687 · **Forks**: 13,042 · **Open issues**: 6,093 · **Contributors**: 636
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 9119 · **Open PRs**: 749 · **Closed issues**: 5287 · **Open issues**: 803 · **Commits**: 9654
+- **Releases**: 183 · **Merged PRs**: 9119 · **Open PRs**: 750 · **Closed issues**: 5287 · **Open issues**: 806 · **Commits**: 9654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 14 | 335 | 248 | 149 | 186 | 322 |
-| last60d | 2026-10-30 | 27 | 784 | 381 | 354 | 305 | 768 |
-| 90d | 2026-09-30 | 40 | 1244 | 503 | 711 | 463 | 1268 |
-| last180d | 2026-07-02 | 78 | 1849 | 749 | 1142 | 733 | 1927 |
-| 360d | 2026-01-03 | 88 | 3090 | 749 | 1691 | 800 | 3818 |
-| last720d | 2025-01-08 | 100 | 6003 | 749 | 3284 | 803 | 6576 |
+| 30d | 2026-11-30 | 13 | 324 | 243 | 148 | 188 | 322 |
+| last60d | 2026-10-31 | 27 | 771 | 379 | 344 | 307 | 768 |
+| 90d | 2026-10-01 | 40 | 1243 | 504 | 709 | 466 | 1268 |
+| last180d | 2026-07-03 | 78 | 1848 | 750 | 1138 | 735 | 1927 |
+| 360d | 2026-01-04 | 88 | 3088 | 750 | 1691 | 803 | 3818 |
+| last720d | 2025-01-09 | 100 | 5993 | 750 | 3272 | 806 | 6565 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T05:51:33Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T04:49:37Z._
