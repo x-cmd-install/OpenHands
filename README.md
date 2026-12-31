@@ -38,22 +38,22 @@ Total: **552,439** lines of code across **2742** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 96,687 · **Forks**: 13,042 · **Open issues**: 6,093 · **Contributors**: 636
+- **Stars**: 96,741 · **Forks**: 13,052 · **Open issues**: 6,096 · **Contributors**: 636
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 9119 · **Open PRs**: 750 · **Closed issues**: 5287 · **Open issues**: 806 · **Commits**: 9654
+- **Releases**: 183 · **Merged PRs**: 9119 · **Open PRs**: 750 · **Closed issues**: 5287 · **Open issues**: 809 · **Commits**: 9654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 13 | 324 | 243 | 148 | 188 | 322 |
-| last60d | 2026-10-31 | 27 | 771 | 379 | 344 | 307 | 768 |
-| 90d | 2026-10-01 | 40 | 1243 | 504 | 709 | 466 | 1268 |
-| last180d | 2026-07-03 | 78 | 1848 | 750 | 1138 | 735 | 1927 |
-| 360d | 2026-01-04 | 88 | 3088 | 750 | 1691 | 803 | 3818 |
-| last720d | 2025-01-09 | 100 | 5993 | 750 | 3272 | 806 | 6565 |
+| 30d | 2026-12-01 | 13 | 313 | 239 | 146 | 188 | 322 |
+| last60d | 2026-11-01 | 27 | 751 | 374 | 331 | 308 | 768 |
+| 90d | 2026-10-02 | 40 | 1235 | 496 | 705 | 465 | 1268 |
+| last180d | 2026-07-04 | 78 | 1847 | 750 | 1137 | 738 | 1927 |
+| 360d | 2026-01-05 | 88 | 3079 | 750 | 1688 | 806 | 3818 |
+| last720d | 2025-01-10 | 100 | 5985 | 750 | 3263 | 809 | 6557 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:49:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:54:48Z._
