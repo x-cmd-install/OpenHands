@@ -38,22 +38,22 @@ Total: **552,446** lines of code across **2742** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 96,800 · **Forks**: 13,060 · **Open issues**: 6,104 · **Contributors**: 636
+- **Stars**: 96,844 · **Forks**: 13,068 · **Open issues**: 6,109 · **Contributors**: 636
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 9121 · **Open PRs**: 756 · **Closed issues**: 5288 · **Open issues**: 816 · **Commits**: 9656
+- **Releases**: 184 · **Merged PRs**: 9121 · **Open PRs**: 756 · **Closed issues**: 5289 · **Open issues**: 820 · **Commits**: 9656
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 14 | 298 | 238 | 140 | 192 | 324 |
-| last60d | 2026-11-02 | 28 | 733 | 379 | 316 | 311 | 770 |
-| 90d | 2026-10-03 | 41 | 1235 | 499 | 705 | 471 | 1270 |
-| last180d | 2026-07-05 | 79 | 1848 | 756 | 1138 | 744 | 1929 |
-| 360d | 2026-01-06 | 89 | 3077 | 756 | 1684 | 813 | 3820 |
-| last720d | 2025-01-11 | 100 | 5984 | 756 | 3258 | 816 | 6550 |
+| 30d | 2026-12-03 | 13 | 289 | 220 | 139 | 191 | 324 |
+| last60d | 2026-11-03 | 28 | 715 | 373 | 306 | 307 | 770 |
+| 90d | 2026-10-04 | 41 | 1232 | 494 | 688 | 471 | 1270 |
+| last180d | 2026-07-06 | 79 | 1839 | 756 | 1138 | 748 | 1929 |
+| 360d | 2026-01-07 | 89 | 3064 | 756 | 1681 | 817 | 3820 |
+| last720d | 2025-01-12 | 100 | 5983 | 756 | 3257 | 820 | 6547 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for OpenHands lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:13:50Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:44:19Z._
